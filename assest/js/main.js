@@ -7,6 +7,6 @@ document.getElementById("convert_to_unicode").addEventListener("click", function
 
 document.getElementById("convert_to_bijoy").addEventListener("click", function() {
   const inputText = document.getElementById("outputText").value;
-  const outputText = convertBijoyToUnicode(inputText);
-  document.getElementById("inputText").value = outputText;
+  const bijoyText = convertUnicodeToBijoy(inputText); // You need to implement this function
+  document.getElementById("inputText").value = bijoyText;
 });
